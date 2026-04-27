@@ -7,4 +7,5 @@ Base.metadata.create_all(engine)
 
 app = FastAPI(title="DevInsight AI", version="1.0.0")
 
-# app.include_router(router)  — add when routers are ready
+from app.api.routers import router
+app.include_router(router)
